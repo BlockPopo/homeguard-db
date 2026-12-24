@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-23 03:48:21",
+    "last_updated": "2026-12-24 03:52:14",
     "vulnerabilities": [
         {
             "cve_id": "CVE-2001-0442",
@@ -4570,6 +4570,59 @@
             "port": 80,
             "cvss_score": 8.8,
             "description": "A vulnerability was detected in Qihoo 360 S5 Robot Vacuum up to 1.8.9.2976. The affected element is an unknown function of the file /app/watchDoge of the component USB Update Routine. Performing a manipulation results in os command injection. The attack is only possible with local access. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+            "easy_description": "ROBOT VACUUM 기기를 최신 상태로 업데이트하는 과정에서 해커가 가짜 악성 파일을 끼워 넣을 수 있는 취약점입니다.",
+            "danger_keywords": [
+                "IoT 해킹 위협",
+                "원격 권한 탈취",
+                "사생활 노출 위험"
+            ],
+            "step_by_step_guide": [
+                "1. 평소에 집에서 쓰시는 와이파이에 스마트폰이 연결되어 있는지 확인하세요.",
+                "2. 스마트폰에서 해당 기기를 조작하는 '전용 앱(Tapo, Mi Home 등)'을 켜주세요.",
+                "3. 앱 안의 기기 설정 메뉴로 들어가 '소프트웨어(펌웨어) 업데이트' 버튼을 눌러 안전한 최신 버전으로 만들어주세요.",
+                "4. 업데이트가 완전히 끝날 때까지 기기의 전원을 끄거나 코드를 뽑지 마세요."
+            ]
+        },
+        {
+            "cve_id": "CVE-2026-155258",
+            "device_keyword": "robot vacuum",
+            "port": 80,
+            "cvss_score": 0.0,
+            "description": "Affected Tapo robot vacuums contain an OS command injection vulnerability in the voice package configuration functionality. Improper validation of a user-controlled parameter may allow an authenticated attacker to execute arbitrary system commands with root privileges. \n\n\n\nSuccessful exploitation may result in unauthorized device control, disclosure of sensitive information, or modification of device functionality.",
+            "easy_description": "해커가 멀리서 ROBOT VACUUM 기기를 마음대로 조종하거나 기기를 망가뜨릴 수 있는 치명적인 결함이 발견되었습니다.",
+            "danger_keywords": [
+                "IoT 해킹 위협",
+                "원격 권한 탈취",
+                "사생활 노출 위험"
+            ],
+            "step_by_step_guide": [
+                "1. 즉시 스마트폰에서 기기 전용 앱을 켜고 최신 소프트웨어(펌웨어) 업데이트를 진행하세요.",
+                "2. 만약 제조사에서 아직 업데이트를 만들어주지 않았다면, 당분간 기기의 전원을 끄고 사용을 멈추는 것이 가장 안전합니다."
+            ]
+        },
+        {
+            "cve_id": "CVE-2026-155259",
+            "device_keyword": "robot vacuum",
+            "port": 80,
+            "cvss_score": 0.0,
+            "description": "Affected Tapo robot vacuums contain a NULL pointer dereference vulnerability in request parameter processing. A specially crafted request with a missing or malformed parameter from an attacker may cause the device service to crash. Successful exploitation may cause repeated service interruptions and intermittent service availability.",
+            "easy_description": "ROBOT VACUUM 기기의 소프트웨어에 해커가 악용할 수 있는 보안 취약점이 보고되었습니다.",
+            "danger_keywords": [
+                "IoT 해킹 위협",
+                "원격 권한 탈취",
+                "사생활 노출 위험"
+            ],
+            "step_by_step_guide": [
+                "1. 스마트폰에서 해당 기기의 전용 앱을 실행해 주세요.",
+                "2. 설정 메뉴를 열어 기기를 최신 소프트웨어(펌웨어)로 업데이트해 주세요."
+            ]
+        },
+        {
+            "cve_id": "CVE-2026-155260",
+            "device_keyword": "robot vacuum",
+            "port": 80,
+            "cvss_score": 0.0,
+            "description": "Affected Tapo robot vacuums contain an uncontrolled resource consumption vulnerability in firmware upload functionality. An excessively large upload may exhaust device CPU or memory resources and cause the service to crash. Successful exploitation may cause repeated service interruptions and temporary loss of device availability.",
             "easy_description": "ROBOT VACUUM 기기를 최신 상태로 업데이트하는 과정에서 해커가 가짜 악성 파일을 끼워 넣을 수 있는 취약점입니다.",
             "danger_keywords": [
                 "IoT 해킹 위협",
